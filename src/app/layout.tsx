@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { GoogleTagManager } from '@next/third-parties/google';
 import { Playfair_Display } from 'next/font/google';
 import './globals.css';
 // Brand Book 2026 styles (eg-*), shared by the header, footer and every page.
@@ -77,6 +78,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         />
       </head>
       <body className="bg-background text-on-surface antialiased overflow-x-hidden min-h-screen flex flex-col font-sans selection:bg-electric-blue selection:text-white">
+        <GoogleTagManager gtmId="GTM-5RCQ4684" />
         <noscript>
           <iframe
             src="https://www.googletagmanager.com/ns.html?id=GTM-5RCQ4684"
