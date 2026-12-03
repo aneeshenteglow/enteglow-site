@@ -12,6 +12,7 @@
     "postinstall": "bash automation/setup-hooks.sh || true"
   },
   "dependencies": {
+    "@next/third-parties": "^14.2.35",
     "@types/three": "^0.185.4",
     "clsx": "^2.1.1",
     "lucide-react": "^1.31.0",
