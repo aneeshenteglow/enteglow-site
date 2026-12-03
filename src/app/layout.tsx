@@ -65,8 +65,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${displaySerif.variable} light scroll-smooth`}>
-      <body className="bg-background text-on-surface antialiased overflow-x-hidden min-h-screen flex flex-col font-sans selection:bg-electric-blue selection:text-white">
+      <head>
         <GoogleTagManager gtmId="GTM-5RCQ4684" />
+      </head>
+      <body className="bg-background text-on-surface antialiased overflow-x-hidden min-h-screen flex flex-col font-sans selection:bg-electric-blue selection:text-white">
+        {/* <GoogleTagManager gtmId="GTM-5RCQ4684" /> */}
         <noscript>
           <iframe
             src="https://www.googletagmanager.com/ns.html?id=GTM-5RCQ4684"
