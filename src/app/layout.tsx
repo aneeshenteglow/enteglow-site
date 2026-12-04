@@ -69,16 +69,6 @@ export default function RootLayout({
         <GoogleTagManager gtmId="GTM-5RCQ4684" />
       </head>
       <body className="bg-background text-on-surface antialiased overflow-x-hidden min-h-screen flex flex-col font-sans selection:bg-electric-blue selection:text-white">
-        {/* <GoogleTagManager gtmId="GTM-5RCQ4684" /> */}
-        <noscript>
-          <iframe
-            src="https://www.googletagmanager.com/ns.html?id=GTM-5RCQ4684"
-            height="0"
-            width="0"
-            style={{ display: 'none', visibility: 'hidden' }}
-            title="Google Tag Manager"
-          />
-        </noscript>
         <Header />
         <main id="main-content" className="flex-grow">
           {children}
